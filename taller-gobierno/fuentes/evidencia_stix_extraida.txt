@@ -1,0 +1,453 @@
+# GROUPS
+
+## G0007 APT28
+STIX: intrusion-set--bef4c620-0787-42a8-a96d-b7eb6e85917c
+Modified: 2026-07-31T20:48:44.067Z
+Description: [APT28](https://attack.mitre.org/groups/G0007) is a threat group that has been attributed to Russia's General Staff Main Intelligence Directorate (GRU) 85th Main Special Service Center (GTsSS) military unit 26165.(Citation: NSA/FBI Drovorub August 2020)(Citation: Cybersecurity Advisory GRU Brute Force Campaign July 2021) This group has been active since at least 2004.(Citation: DOJ GRU Indictment Jul 2018)(Citation: Ars Technica GRU indictment Jul 2018)(Citation: Crowdstrike DNC June 2016)(Citation: FireEye APT28)(Citation: SecureWorks TG-4127)(Citation: FireEye APT28 January 2017)(Citation: GRIZZLY STEPPE JAR)(Citation: Sofacy DealersChoice)(Citation: Palo Alto Sofacy 06-2018)(Citation: Symantec APT28 Oct 2018)(Citation: ESET Zebrocy May 2019)
+
+[APT28](https://attack.mitre.org/groups/G0007) reportedly compromised the Hillary Clinton campaign, the Democratic National Committee, and the Democratic Congressional Campaign Committee in 2016 in an attempt to interfere with the U.S. presidential election.(Citation: Crowdstrike DNC June 2016) In 2018, the US indicted five GRU Unit 26165 officers associated with [APT28](https://attack.mitre.org/groups/G0007) for cyber operations (including close-access operations) conducted between 2014 and 2018 against the World Anti-Doping Agency (WADA), the US Anti-Doping Agency, a US nuclear facility, the Organization for the Prohibition of Chemical Weapons (OPCW), the Spiez Swiss Chemicals Laboratory, and other organizations.(Citation: US District Court Indictment GRU Oct 2018) Some of these were conducted with the assistance of GRU Unit 74455, which is also referred to as [Sandworm Team](https://attack.mitre.org/groups/G0034).
+External references:
+  - source_name=mitre-attack | external_id=G0007 | url=https://attack.mitre.org/groups/G0007 | description=
+  - source_name=SNAKEMACKEREL | external_id= | url= | description=(Citation: Accenture SNAKEMACKEREL Nov 2018)
+  - source_name=Fancy Bear | external_id= | url= | description=(Citation: Crowdstrike DNC June 2016)(Citation: Kaspersky Sofacy)(Citation: ESET Sednit Part 3)(Citation: Ars Technica GRU indictment Jul 2018)(Citation: Talos Seduploader Oct 2017)(Citation: Symantec
+  - source_name=Tsar Team | external_id= | url= | description=(Citation: ESET Sednit Part 3)(Citation: Talos Seduploader Oct 2017)(Citation: Talos Seduploader Oct 2017)
+  - source_name=APT28 | external_id= | url= | description=(Citation: FireEye APT28) (Citation: SecureWorks TG-4127) (Citation: Crowdstrike DNC June 2016) (Citation: Kaspersky Sofacy) (Citation: ESET Sednit Part 3) (Citation: Ars Technica GRU indictment Jul 2
+  - source_name=STRONTIUM | external_id= | url= | description=(Citation: Kaspersky Sofacy)(Citation: ESET Sednit Part 3)(Citation: Microsoft STRONTIUM Aug 2019)(Citation: Microsoft STRONTIUM New Patterns Cred Harvesting Sept 2020)(Citation: TrendMicro Pawn Storm
+  - source_name=FROZENLAKE | external_id= | url= | description=(Citation: Leonard TAG 2023)
+  - source_name=Forest Blizzard | external_id= | url= | description=(Citation: Microsoft Threat Actor Naming July 2023)
+  - source_name=GruesomeLarch | external_id= | url= | description=(Citation: Nearest Neighbor Volexity)
+  - source_name=IRON TWILIGHT | external_id= | url= | description=(Citation: Secureworks IRON TWILIGHT Profile)(Citation: Secureworks IRON TWILIGHT Active Measures March 2017)
+  - source_name=Threat Group-4127 | external_id= | url= | description=(Citation: SecureWorks TG-4127)
+  - source_name=TG-4127 | external_id= | url= | description=(Citation: SecureWorks TG-4127)
+  - source_name=Pawn Storm | external_id= | url= | description=(Citation: SecureWorks TG-4127)(Citation: ESET Sednit Part 3)(Citation: TrendMicro Pawn Storm Dec 2020) 
+  - source_name=Swallowtail | external_id= | url= | description=(Citation: Symantec APT28 Oct 2018)
+  - source_name=Group 74 | external_id= | url= | description=(Citation: Talos Seduploader Oct 2017)
+  - source_name=Accenture SNAKEMACKEREL Nov 2018 | external_id= | url=https://www.accenture.com/t20181129T203820Z__w__/us-en/_acnmedia/PDF-90/Accenture-snakemackerel-delivers-zekapab-malware.pdf#zoom=50 | description=Accenture Security. (2018, November 29). SNAKEMACKEREL. Retrieved April 15, 2019.
+  - source_name=Crowdstrike DNC June 2016 | external_id= | url=https://www.crowdstrike.com/blog/bears-midst-intrusion-democratic-national-committee/ | description=Alperovitch, D.. (2016, June 15). Bears in the Midst: Intrusion into the Democratic National Committee. Retrieved August 3, 2016.
+  - source_name=Leonard TAG 2023 | external_id= | url=https://blog.google/threat-analysis-group/ukraine-remains-russias-biggest-cyber-focus-in-2023/ | description=Billy Leonard. (2023, April 19). Ukraine remains Russia’s biggest cyber focus in 2023. Retrieved March 1, 2024.
+  - source_name=US District Court Indictment GRU Oct 2018 | external_id= | url=https://www.justice.gov/opa/page/file/1098481/download | description=Brady, S . (2018, October 3). Indictment - United States vs Aleksei Sergeyevich Morenets, et al.. Retrieved October 1, 2020.
+  - source_name=GRIZZLY STEPPE JAR | external_id= | url=https://www.us-cert.gov/sites/default/files/publications/JAR_16-20296A_GRIZZLY%20STEPPE-2016-1229.pdf | description=Department of Homeland Security and Federal Bureau of Investigation. (2016, December 29). GRIZZLY STEPPE – Russian Malicious Cyber Activity. Retrieved January 11, 2017.
+  - source_name=ESET Zebrocy May 2019 | external_id= | url=https://www.welivesecurity.com/2019/05/22/journey-zebrocy-land/ | description=ESET Research. (2019, May 22). A journey to Zebrocy land. Retrieved June 20, 2019.
+  - source_name=ESET Sednit Part 3 | external_id= | url=http://www.welivesecurity.com/wp-content/uploads/2016/10/eset-sednit-part3.pdf | description=ESET. (2016, October). En Route with Sednit - Part 3: A Mysterious Downloader. Retrieved November 21, 2016.
+  - source_name=Sofacy DealersChoice | external_id= | url=https://researchcenter.paloaltonetworks.com/2018/03/unit42-sofacy-uses-dealerschoice-target-european-government-agency/ | description=Falcone, R. (2018, March 15). Sofacy Uses DealersChoice to Target European Government Agency. Retrieved June 4, 2018.
+  - source_name=FireEye APT28 January 2017 | external_id= | url=https://www.mandiant.com/sites/default/files/2021-09/APT28-Center-of-Storm-2017.pdf | description=FireEye iSIGHT Intelligence. (2017, January 11). APT28: At the Center of the Storm. Retrieved November 17, 2024.
+  - source_name=FireEye APT28 | external_id= | url=https://web.archive.org/web/20151022204649/https://www.fireeye.com/content/dam/fireeye-www/global/en/current-threats/pdfs/rpt-apt28.pdf | description=FireEye. (2015). APT28: A WINDOW INTO RUSSIA’S CYBER ESPIONAGE OPERATIONS?. Retrieved August 19, 2015.
+  - source_name=Ars Technica GRU indictment Jul 2018 | external_id= | url=https://arstechnica.com/information-technology/2018/07/from-bitly-to-x-agent-how-gru-hackers-targeted-the-2016-presidential-election/ | description=Gallagher, S. (2018, July 27). How they did it (and will likely try again): GRU hackers vs. US elections. Retrieved September 13, 2018.
+  - source_name=TrendMicro Pawn Storm Dec 2020 | external_id= | url=https://www.trendmicro.com/en_us/research/20/l/pawn-storm-lack-of-sophistication-as-a-strategy.html | description=Hacquebord, F., Remorin, L. (2020, December 17). Pawn Storm’s Lack of Sophistication as a Strategy. Retrieved January 13, 2021.
+  - source_name=Securelist Sofacy Feb 2018 | external_id= | url=https://securelist.com/a-slice-of-2017-sofacy-activity/83930/ | description=Kaspersky Lab's Global Research & Analysis Team. (2018, February 20). A Slice of 2017 Sofacy Activity. Retrieved November 27, 2018.
+  - source_name=Kaspersky Sofacy | external_id= | url=https://securelist.com/sofacy-apt-hits-high-profile-targets-with-updated-toolset/72924/ | description=Kaspersky Lab's Global Research and Analysis Team. (2015, December 4). Sofacy APT hits high profile targets with updated toolset. Retrieved December 10, 2015.
+  - source_name=Nearest Neighbor Volexity | external_id= | url=https://www.volexity.com/blog/2024/11/22/the-nearest-neighbor-attack-how-a-russian-apt-weaponized-nearby-wi-fi-networks-for-covert-access/ | description=Koessel, Sean. Adair, Steven. Lancaster, Tom. (2024, November 22). The Nearest Neighbor Attack: How A Russian APT Weaponized Nearby Wi-Fi Networks for Covert Access. Retrieved February 25, 2025.
+  - source_name=Palo Alto Sofacy 06-2018 | external_id= | url=https://researchcenter.paloaltonetworks.com/2018/06/unit42-sofacy-groups-parallel-attacks/ | description=Lee, B., Falcone, R. (2018, June 06). Sofacy Group’s Parallel Attacks. Retrieved June 18, 2018.
+  - source_name=Talos Seduploader Oct 2017 | external_id= | url=https://blog.talosintelligence.com/2017/10/cyber-conflict-decoy-document.html | description=Mercer, W., et al. (2017, October 22). "Cyber Conflict" Decoy Document Used in Real Cyber Conflict. Retrieved November 2, 2018.
+  - source_name=Microsoft Threat Actor Naming July 2023 | external_id= | url=https://learn.microsoft.com/en-us/microsoft-365/security/intelligence/microsoft-threat-actor-naming?view=o365-worldwide | description=Microsoft . (2023, July 12). How Microsoft names threat actors. Retrieved November 17, 2023.
+  - source_name=Microsoft STRONTIUM New Patterns Cred Harvesting Sept 2020 | external_id= | url=https://www.microsoft.com/security/blog/2020/09/10/strontium-detecting-new-patters-credential-harvesting/ | description=Microsoft Threat Intelligence Center (MSTIC). (2020, September 10). STRONTIUM: Detecting new patterns in credential harvesting. Retrieved September 11, 2020.
+  - source_name=Microsoft STRONTIUM Aug 2019 | external_id= | url=https://msrc-blog.microsoft.com/2019/08/05/corporate-iot-a-path-to-intrusion/ | description=MSRC Team. (2019, August 5). Corporate IoT – a path to intrusion. Retrieved August 16, 2019.
+  - source_name=DOJ GRU Indictment Jul 2018 | external_id= | url=https://cdn.cnn.com/cnn/2018/images/07/13/gru.indictment.pdf | description=Mueller, R. (2018, July 13). Indictment - United States of America vs. VIKTOR BORISOVICH NETYKSHO, et al. Retrieved November 17, 2024.
+  - source_name=Cybersecurity Advisory GRU Brute Force Campaign July 2021 | external_id= | url=https://media.defense.gov/2021/Jul/01/2002753896/-1/-1/1/CSA_GRU_GLOBAL_BRUTE_FORCE_CAMPAIGN_UOO158036-21.PDF | description=NSA, CISA, FBI, NCSC. (2021, July). Russian GRU Conducting Global Brute Force Campaign to Compromise Enterprise and Cloud Environments. Retrieved July 26, 2021.
+  - source_name=NSA/FBI Drovorub August 2020 | external_id= | url=https://media.defense.gov/2020/Aug/13/2002476465/-1/-1/0/CSA_DROVORUB_RUSSIAN_GRU_MALWARE_AUG_2020.PDF | description=NSA/FBI. (2020, August). Russian GRU 85th GTsSS Deploys Previously Undisclosed Drovorub Malware. Retrieved August 25, 2020.
+  - source_name=SecureWorks TG-4127 | external_id= | url=https://www.secureworks.com/research/threat-group-4127-targets-hillary-clinton-presidential-campaign | description=SecureWorks Counter Threat Unit Threat Intelligence. (2016, June 16). Threat Group-4127 Targets Hillary Clinton Presidential Campaign. Retrieved August 3, 2016.
+  - source_name=Secureworks IRON TWILIGHT Active Measures March 2017 | external_id= | url=https://www.secureworks.com/research/iron-twilight-supports-active-measures | description=Secureworks CTU. (2017, March 30). IRON TWILIGHT Supports Active Measures. Retrieved February 28, 2022.
+  - source_name=Secureworks IRON TWILIGHT Profile | external_id= | url=https://www.secureworks.com/research/threat-profiles/iron-twilight | description=Secureworks CTU. (n.d.). IRON TWILIGHT. Retrieved February 28, 2022.
+  - source_name=Symantec APT28 Oct 2018 | external_id= | url=https://www.symantec.com/blogs/election-security/apt28-espionage-military-government | description=Symantec Security Response. (2018, October 04). APT28: New Espionage Operations Target Military and Government Organizations. Retrieved November 14, 2018.
+  - source_name=Sednit | external_id= | url= | description=This designation has been used in reporting both to refer to the threat group and its associated malware [JHUHUGIT](https://attack.mitre.org/software/S0044).(Citation: FireEye APT28 January 2017)(Cita
+  - source_name=Sofacy | external_id= | url= | description=This designation has been used in reporting both to refer to the threat group and its associated malware.(Citation: FireEye APT28)(Citation: SecureWorks TG-4127)(Citation: Crowdstrike DNC June 2016)(C
+
+## G0016 APT29
+STIX: intrusion-set--899ce53f-13a0-479b-a0e4-67d46e241542
+Modified: 2026-07-31T18:48:06.517Z
+Description: [APT29](https://attack.mitre.org/groups/G0016) is threat group that has been attributed to Russia's Foreign Intelligence Service (SVR).(Citation: White House Imposing Costs RU Gov April 2021)(Citation: UK Gov Malign RIS Activity April 2021) They have operated since at least 2008, often targeting government networks in Europe and NATO member countries, research institutes, and think tanks. [APT29](https://attack.mitre.org/groups/G0016) reportedly compromised the Democratic National Committee starting in the summer of 2015.(Citation: F-Secure The Dukes)(Citation: GRIZZLY STEPPE JAR)(Citation: Crowdstrike DNC June 2016)(Citation: UK Gov UK Exposes Russia SolarWinds April 2021)
+
+In April 2021, the US and UK governments attributed the [SolarWinds Compromise](https://attack.mitre.org/campaigns/C0024) to the SVR; public statements included citations to [APT29](https://attack.mitre.org/groups/G0016), Cozy Bear, and The Dukes.(Citation: NSA Joint Advisory SVR SolarWinds April 2021)(Citation: UK NSCS Russia SolarWinds April 2021) Industry reporting also referred to the actors involved in this campaign as UNC2452, NOBELIUM, StellarParticle, Dark Halo, and SolarStorm.(Citation: FireEye SUNBURST Backdoor December 2020)(Citation: MSTIC NOBELIUM Mar 2021)(Citation: CrowdStrike SUNSPOT Implant January 2021)(Citation: Volexity SolarWinds)(Citation: Cybersecurity Advisory SVR TTP May 2021)(Citation: Unit 42 SolarStorm December 2020)
+External references:
+  - source_name=mitre-attack | external_id=G0016 | url=https://attack.mitre.org/groups/G0016 | description=
+  - source_name=CozyDuke | external_id= | url= | description=(Citation: Crowdstrike DNC June 2016)
+  - source_name=Cozy Bear | external_id= | url= | description=(Citation: Crowdstrike DNC June 2016)(Citation: ESET Dukes October 2019)(Citation: NCSC APT29 July 2020)(Citation: Cybersecurity Advisory SVR TTP May 2021)(Citation: CrowdStrike StellarParticle Januar
+  - source_name=The Dukes | external_id= | url= | description=(Citation: F-Secure The Dukes)(Citation: ESET Dukes October 2019)(Citation: NCSC APT29 July 2020)(Citation: Cybersecurity Advisory SVR TTP May 2021)
+  - source_name=APT29 | external_id= | url= | description=(Citation: F-Secure The Dukes)(Citation: FireEye APT29 Nov 2018)(Citation: ESET Dukes October 2019)(Citation: NCSC APT29 July 2020)(Citation: Cybersecurity Advisory SVR TTP May 2021)
+  - source_name=UNC2452 | external_id= | url= | description=(Citation: FireEye SUNBURST Backdoor December 2020)
+  - source_name=UNC3524 | external_id= | url= | description=(Citation: Mandiant APT29 Eye Spy Email Nov 22)
+  - source_name=Midnight Blizzard | external_id= | url= | description=(Citation: Microsoft Threat Actor Naming July 2023)
+  - source_name=YTTRIUM | external_id= | url= | description=(Citation: Microsoft Unidentified Dec 2018)
+  - source_name=NOBELIUM | external_id= | url= | description=(Citation: MSTIC NOBELIUM Mar 2021)(Citation: MSTIC NOBELIUM May 2021)(Citation: MSTIC Nobelium Toolset May 2021)(Citation: MSRC Nobelium June 2021)
+  - source_name=Blue Kitsune | external_id= | url= | description=(Citation: PWC WellMess July 2020)(Citation: PWC WellMess C2 August 2020)
+  - source_name=IRON HEMLOCK | external_id= | url= | description=(Citation: Secureworks IRON HEMLOCK Profile)
+  - source_name=IRON RITUAL | external_id= | url= | description=(Citation: Secureworks IRON RITUAL Profile)
+  - source_name=NobleBaron | external_id= | url= | description=(Citation: SentinelOne NobleBaron June 2021)
+  - source_name=SolarStorm | external_id= | url= | description=(Citation: Unit 42 SolarStorm December 2020)
+  - source_name=Dark Halo | external_id= | url= | description=(Citation: Volexity SolarWinds)
+  - source_name=Crowdstrike DNC June 2016 | external_id= | url=https://www.crowdstrike.com/blog/bears-midst-intrusion-democratic-national-committee/ | description=Alperovitch, D.. (2016, June 15). Bears in the Midst: Intrusion into the Democratic National Committee. Retrieved August 3, 2016.
+  - source_name=Volexity SolarWinds | external_id= | url=https://www.volexity.com/blog/2020/12/14/dark-halo-leverages-solarwinds-compromise-to-breach-organizations/ | description=Cash, D. et al. (2020, December 14). Dark Halo Leverages SolarWinds Compromise to Breach Organizations. Retrieved December 29, 2020.
+  - source_name=CrowdStrike SUNSPOT Implant January 2021 | external_id= | url=https://www.crowdstrike.com/blog/sunspot-malware-technical-analysis/ | description=CrowdStrike Intelligence Team. (2021, January 11). SUNSPOT: An Implant in the Build Process. Retrieved January 11, 2021.
+  - source_name=CrowdStrike StellarParticle January 2022 | external_id= | url=https://www.crowdstrike.com/blog/observations-from-the-stellarparticle-campaign/ | description=CrowdStrike. (2022, January 27). Early Bird Catches the Wormhole: Observations from the StellarParticle Campaign. Retrieved February 7, 2022.
+  - source_name=GRIZZLY STEPPE JAR | external_id= | url=https://www.us-cert.gov/sites/default/files/publications/JAR_16-20296A_GRIZZLY%20STEPPE-2016-1229.pdf | description=Department of Homeland Security and Federal Bureau of Investigation. (2016, December 29). GRIZZLY STEPPE – Russian Malicious Cyber Activity. Retrieved January 11, 2017.
+  - source_name=FireEye APT29 Nov 2018 | external_id= | url=https://www.fireeye.com/blog/threat-research/2018/11/not-so-cozy-an-uncomfortable-examination-of-a-suspected-apt29-phishing-campaign.html | description=Dunwoody, M., et al. (2018, November 19). Not So Cozy: An Uncomfortable Examination of a Suspected APT29 Phishing Campaign. Retrieved November 27, 2018.
+  - source_name=F-Secure The Dukes | external_id= | url=https://www.f-secure.com/documents/996508/1030745/dukes_whitepaper.pdf | description=F-Secure Labs. (2015, September 17). The Dukes: 7 years of Russian cyberespionage. Retrieved December 10, 2015.
+  - source_name=ESET Dukes October 2019 | external_id= | url=https://www.welivesecurity.com/wp-content/uploads/2019/10/ESET_Operation_Ghost_Dukes.pdf | description=Faou, M., Tartare, M., Dupuy, T. (2019, October). OPERATION GHOST. Retrieved September 23, 2020.
+  - source_name=FireEye SUNBURST Backdoor December 2020 | external_id= | url=https://www.fireeye.com/blog/threat-research/2020/12/evasive-attacker-leverages-solarwinds-supply-chain-compromises-with-sunburst-backdoor.html | description=FireEye. (2020, December 13). Highly Evasive Attacker Leverages SolarWinds Supply Chain to Compromise Multiple Global Victims With SUNBURST Backdoor. Retrieved January 4, 2021.
+  - source_name=SentinelOne NobleBaron June 2021 | external_id= | url=https://labs.sentinelone.com/noblebaron-new-poisoned-installers-could-be-used-in-supply-chain-attacks/ | description=Guerrero-Saade, J. (2021, June 1). NobleBaron | New Poisoned Installers Could Be Used In Supply Chain Attacks. Retrieved August 4, 2021.
+  - source_name=Mandiant APT29 Eye Spy Email Nov 22 | external_id= | url=https://www.mandiant.com/resources/blog/unc3524-eye-spy-email | description=Mandiant. (2022, May 2). UNC3524: Eye Spy on Your Email. Retrieved August 17, 2023.
+  - source_name=Microsoft Threat Actor Naming July 2023 | external_id= | url=https://learn.microsoft.com/en-us/microsoft-365/security/intelligence/microsoft-threat-actor-naming?view=o365-worldwide | description=Microsoft . (2023, July 12). How Microsoft names threat actors. Retrieved November 17, 2023.
+  - source_name=Microsoft Unidentified Dec 2018 | external_id= | url=https://www.microsoft.com/security/blog/2018/12/03/analysis-of-cyberattack-on-u-s-think-tanks-non-profits-public-sector-by-unidentified-attackers/ | description=Microsoft Defender Research Team. (2018, December 3). Analysis of cyberattack on U.S. think tanks, non-profits, public sector by unidentified attackers. Retrieved April 15, 2019.
+  - source_name=MSTIC NOBELIUM May 2021 | external_id= | url=https://www.microsoft.com/security/blog/2021/05/27/new-sophisticated-email-based-attack-from-nobelium/ | description=Microsoft Threat Intelligence Center (MSTIC). (2021, May 27). New sophisticated email-based attack from NOBELIUM. Retrieved May 28, 2021.
+  - source_name=MSRC Nobelium June 2021 | external_id= | url=https://msrc-blog.microsoft.com/2021/06/25/new-nobelium-activity/ | description=MSRC. (2021, June 25). New Nobelium activity. Retrieved August 4, 2021.
+  - source_name=MSTIC Nobelium Toolset May 2021 | external_id= | url=https://www.microsoft.com/security/blog/2021/05/28/breaking-down-nobeliums-latest-early-stage-toolset/ | description=MSTIC. (2021, May 28). Breaking down NOBELIUM’s latest early-stage toolset. Retrieved August 4, 2021.
+  - source_name=MSTIC NOBELIUM Mar 2021 | external_id= | url=https://www.microsoft.com/security/blog/2021/03/04/goldmax-goldfinder-sibot-analyzing-nobelium-malware/ | description=Nafisi, R., Lelli, A. (2021, March 4). GoldMax, GoldFinder, and Sibot: Analyzing NOBELIUM’s layered persistence. Retrieved March 8, 2021.
+  - source_name=NCSC APT29 July 2020 | external_id= | url=https://www.ncsc.gov.uk/files/Advisory-APT29-targets-COVID-19-vaccine-development-V1-1.pdf | description=National Cyber Security Centre. (2020, July 16). Advisory: APT29 targets COVID-19 vaccine development. Retrieved September 29, 2020.
+  - source_name=Cybersecurity Advisory SVR TTP May 2021 | external_id= | url=https://www.ncsc.gov.uk/files/Advisory-further-TTPs-associated-with-SVR-cyber-actors.pdf | description=NCSC, CISA, FBI, NSA. (2021, May 7). Further TTPs associated with SVR cyber actors. Retrieved July 29, 2021.
+  - source_name=NSA Joint Advisory SVR SolarWinds April 2021 | external_id= | url=https://media.defense.gov/2021/Apr/15/2002621240/-1/-1/0/CSA_SVR_TARGETS_US_ALLIES_UOO13234021.PDF/CSA_SVR_TARGETS_US_ALLIES_UOO13234021.PDF | description=NSA, FBI, DHS. (2021, April 15). Russian SVR Targets U.S. and Allied Networks. Retrieved April 16, 2021.
+  - source_name=PWC WellMess C2 August 2020 | external_id= | url=https://www.pwc.co.uk/issues/cyber-security-services/insights/wellmess-analysis-command-control.html | description=PWC. (2020, August 17). WellMess malware: analysis of its Command and Control (C2) server. Retrieved September 29, 2020.
+  - source_name=PWC WellMess July 2020 | external_id= | url=https://www.pwc.co.uk/issues/cyber-security-services/insights/cleaning-up-after-wellmess.html | description=PWC. (2020, July 16). How WellMess malware has been used to target COVID-19 vaccines. Retrieved September 24, 2020.
+  - source_name=Secureworks IRON HEMLOCK Profile | external_id= | url=http://www.secureworks.com/research/threat-profiles/iron-hemlock | description=Secureworks CTU. (n.d.). IRON HEMLOCK. Retrieved February 22, 2022.
+  - source_name=Secureworks IRON RITUAL Profile | external_id= | url=https://www.sophos.com/en-us/threat-profiles/iron-ritual | description=Secureworks CTU. (n.d.). IRON RITUAL. Retrieved February 24, 2022.
+  - source_name=UK Gov Malign RIS Activity April 2021 | external_id= | url=https://www.gov.uk/government/news/russia-uk-and-us-expose-global-campaigns-of-malign-activity-by-russian-intelligence-services | description=UK Gov. (2021, April 15). UK and US expose global campaign of malign activity by Russian intelligence services . Retrieved April 16, 2021.
+  - source_name=UK Gov UK Exposes Russia SolarWinds April 2021 | external_id= | url=https://www.gov.uk/government/news/russia-uk-exposes-russian-involvement-in-solarwinds-cyber-compromise | description=UK Gov. (2021, April 15). UK exposes Russian involvement in SolarWinds cyber compromise . Retrieved April 16, 2021.
+  - source_name=UK NSCS Russia SolarWinds April 2021 | external_id= | url=https://www.ncsc.gov.uk/news/uk-and-us-call-out-russia-for-solarwinds-compromise | description=UK NCSC. (2021, April 15). UK and US call out Russia for SolarWinds compromise. Retrieved April 16, 2021.
+  - source_name=Unit 42 SolarStorm December 2020 | external_id= | url=https://unit42.paloaltonetworks.com/solarstorm-supply-chain-attack-timeline/ | description=Unit 42. (2020, December 23). SolarStorm Supply Chain Attack Timeline. Retrieved March 24, 2023.
+  - source_name=White House Imposing Costs RU Gov April 2021 | external_id= | url=https://www.whitehouse.gov/briefing-room/statements-releases/2021/04/15/fact-sheet-imposing-costs-for-harmful-foreign-activities-by-the-russian-government/ | description=White House. (2021, April 15). Imposing Costs for Harmful Foreign Activities by the Russian Government. Retrieved April 16, 2021.
+
+## G0010 Turla
+STIX: intrusion-set--7a19ecb1-3c65-4de3-a230-993516aed6a6
+Modified: 2026-07-31T18:48:02.956Z
+Description: [Turla](https://attack.mitre.org/groups/G0010) is a cyber espionage threat group that has been attributed to Russia's Federal Security Service (FSB).  They have compromised victims in over 50 countries since at least 2004, spanning a range of industries including government, embassies, military, education, research and pharmaceutical companies. [Turla](https://attack.mitre.org/groups/G0010) is known for conducting watering hole and spearphishing campaigns, and leveraging in-house tools and malware, such as [Uroburos](https://attack.mitre.org/software/S0022).(Citation: Kaspersky Turla)(Citation: ESET Gazer Aug 2017)(Citation: CrowdStrike VENOMOUS BEAR)(Citation: ESET Turla Mosquito Jan 2018)(Citation: Joint Cybersecurity Advisory AA23-129A Snake Malware May 2023)
+External references:
+  - source_name=mitre-attack | external_id=G0010 | url=https://attack.mitre.org/groups/G0010 | description=
+  - source_name=BELUGASTURGEON | external_id= | url= | description=(Citation: Accenture HyperStack October 2020)
+  - source_name=Krypton | external_id= | url= | description=(Citation: CrowdStrike VENOMOUS BEAR)
+  - source_name=Snake | external_id= | url= | description=(Citation: CrowdStrike VENOMOUS BEAR)(Citation: ESET Turla PowerShell May 2019)(Citation: Talos TinyTurla September 2021)
+  - source_name=Venomous Bear | external_id= | url= | description=(Citation: CrowdStrike VENOMOUS BEAR)(Citation: Talos TinyTurla September 2021)
+  - source_name=Turla | external_id= | url= | description=(Citation: Kaspersky Turla)
+  - source_name=Group 88 | external_id= | url= | description=(Citation: Leonardo Turla Penquin May 2020)
+  - source_name=Secret Blizzard | external_id= | url= | description=(Citation: Microsoft Threat Actor Naming July 2023)
+  - source_name=IRON HUNTER | external_id= | url= | description=(Citation: Secureworks IRON HUNTER Profile)
+  - source_name=Accenture HyperStack October 2020 | external_id= | url=https://web.archive.org/web/20201101015247/https://www.accenture.com/us-en/blogs/cyber-defense/turla-belugasturgeon-compromises-government-entity | description=Accenture. (2020, October). Turla uses HyperStack, Carbon, and Kazuar to compromise government entity. Retrieved December 2, 2020.
+  - source_name=Waterbug | external_id= | url= | description=Based similarity in TTPs and malware used, Turla and Waterbug appear to be the same group.(Citation: Symantec Waterbug)
+  - source_name=Talos TinyTurla September 2021 | external_id= | url=https://blog.talosintelligence.com/2021/09/tinyturla.html | description=Cisco Talos. (2021, September 21). TinyTurla - Turla deploys new malware to keep a secret backdoor on victim machines. Retrieved December 2, 2021.
+  - source_name=ESET Turla Mosquito Jan 2018 | external_id= | url=https://www.welivesecurity.com/wp-content/uploads/2018/01/ESET_Turla_Mosquito.pdf | description=ESET, et al. (2018, January). Diplomats in Eastern Europe bitten by a Turla mosquito. Retrieved July 3, 2018.
+  - source_name=ESET Gazer Aug 2017 | external_id= | url=https://www.welivesecurity.com/wp-content/uploads/2017/08/eset-gazer.pdf | description=ESET. (2017, August). Gazing at Gazer: Turla’s new second stage backdoor. Retrieved September 14, 2017.
+  - source_name=ESET Turla PowerShell May 2019 | external_id= | url=https://www.welivesecurity.com/2019/05/29/turla-powershell-usage/ | description=Faou, M. and Dumont R.. (2019, May 29). A dive into Turla PowerShell usage. Retrieved June 14, 2019.
+  - source_name=Joint Cybersecurity Advisory AA23-129A Snake Malware May 2023 | external_id= | url=https://www.cisa.gov/sites/default/files/2023-05/aa23-129a_snake_malware_2.pdf | description=FBI et al. (2023, May 9). Hunting Russian Intelligence “Snake” Malware. Retrieved June 8, 2023.
+  - source_name=Securelist WhiteBear Aug 2017 | external_id= | url=https://securelist.com/introducing-whitebear/81638/ | description=Kaspersky Lab's Global Research & Analysis Team. (2017, August 30). Introducing WhiteBear. Retrieved September 21, 2017.
+  - source_name=Kaspersky Turla | external_id= | url=https://securelist.com/the-epic-turla-operation/65545/ | description=Kaspersky Lab's Global Research and Analysis Team. (2014, August 7). The Epic Turla Operation: Solving some of the mysteries of Snake/Uroburos. Retrieved December 11, 2014.
+  - source_name=Leonardo Turla Penquin May 2020 | external_id= | url=https://www.leonardo.com/documents/20142/10868623/Malware+Technical+Insight+_Turla+%E2%80%9CPenquin_x64%E2%80%9D.pdf | description=Leonardo. (2020, May 29). MALWARE TECHNICAL INSIGHT TURLA “Penquin_x64”. Retrieved March 11, 2021.
+  - source_name=CrowdStrike VENOMOUS BEAR | external_id= | url=https://www.crowdstrike.com/blog/meet-crowdstrikes-adversary-of-the-month-for-march-venomous-bear/ | description=Meyers, A. (2018, March 12). Meet CrowdStrike’s Adversary of the Month for March: VENOMOUS BEAR. Retrieved May 16, 2018.
+  - source_name=Microsoft Threat Actor Naming July 2023 | external_id= | url=https://learn.microsoft.com/en-us/microsoft-365/security/intelligence/microsoft-threat-actor-naming?view=o365-worldwide | description=Microsoft . (2023, July 12). How Microsoft names threat actors. Retrieved November 17, 2023.
+  - source_name=Secureworks IRON HUNTER Profile | external_id= | url=http://www.secureworks.com/research/threat-profiles/iron-hunter | description=Secureworks CTU. (n.d.). IRON HUNTER. Retrieved February 22, 2022.
+  - source_name=Symantec Waterbug | external_id= | url=https://www.threatminer.org/report.php?q=waterbug-attack-group.pdf&y=2015#gsc.tab=0&gsc.q=waterbug-attack-group.pdf&gsc.page=1 | description=Symantec. (2015, January 26). The Waterbug attack group. Retrieved April 10, 2015.
+  - source_name=WhiteBear | external_id= | url= | description=WhiteBear is a designation used by Securelist to describe a cluster of activity that has overlaps with activity described by others as Turla, but appears to have a separate focus.(Citation: Securelist
+
+# SOFTWARE
+
+## S0023 CHOPSTICK (malware)
+STIX: malware--ccd61dfc-b03f-4689-8c18-7c97eab08472
+Modified: 2024-11-17T14:43:38.592Z
+Description: [CHOPSTICK](https://attack.mitre.org/software/S0023) is a malware family of modular backdoors used by [APT28](https://attack.mitre.org/groups/G0007). It has been used since at least 2012 and is usually dropped on victims as second-stage malware, though it has been used as first-stage malware in several cases. It has both Windows and Linux variants. (Citation: FireEye APT28) (Citation: ESET Sednit Part 2) (Citation: FireEye APT28 January 2017) (Citation: DOJ GRU Indictment Jul 2018) It is tracked separately from the [X-Agent for Android](https://attack.mitre.org/software/S0314).
+External references:
+  - source_name=mitre-attack | external_id=S0023 | url=https://attack.mitre.org/software/S0023 | description=
+  - source_name=SPLM | external_id= | url= | description=(Citation: ESET Sednit Part 2) (Citation: FireEye APT28 January 2017)
+  - source_name=Xagent | external_id= | url= | description=(Citation: ESET Sednit Part 2) (Citation: FireEye APT28 January 2017)
+  - source_name=X-Agent | external_id= | url= | description=(Citation: ESET Sednit Part 2) (Citation: FireEye APT28 January 2017)
+  - source_name=webhp | external_id= | url= | description=(Citation: FireEye APT28 January 2017)
+  - source_name=CHOPSTICK | external_id= | url= | description=(Citation: FireEye APT28) (Citation: ESET Sednit Part 2) (Citation: FireEye APT28 January 2017)
+  - source_name=Backdoor.SofacyX | external_id= | url= | description=(Citation: Symantec APT28 Oct 2018)
+  - source_name=ESET Sednit Part 2 | external_id= | url=http://www.welivesecurity.com/wp-content/uploads/2016/10/eset-sednit-part-2.pdf | description=ESET. (2016, October). En Route with Sednit - Part 2: Observing the Comings and Goings. Retrieved November 21, 2016.
+  - source_name=FireEye APT28 January 2017 | external_id= | url=https://www.mandiant.com/sites/default/files/2021-09/APT28-Center-of-Storm-2017.pdf | description=FireEye iSIGHT Intelligence. (2017, January 11). APT28: At the Center of the Storm. Retrieved November 17, 2024.
+  - source_name=FireEye APT28 | external_id= | url=https://web.archive.org/web/20151022204649/https://www.fireeye.com/content/dam/fireeye-www/global/en/current-threats/pdfs/rpt-apt28.pdf | description=FireEye. (2015). APT28: A WINDOW INTO RUSSIA’S CYBER ESPIONAGE OPERATIONS?. Retrieved August 19, 2015.
+  - source_name=DOJ GRU Indictment Jul 2018 | external_id= | url=https://cdn.cnn.com/cnn/2018/images/07/13/gru.indictment.pdf | description=Mueller, R. (2018, July 13). Indictment - United States of America vs. VIKTOR BORISOVICH NETYKSHO, et al. Retrieved November 17, 2024.
+  - source_name=Symantec APT28 Oct 2018 | external_id= | url=https://www.symantec.com/blogs/election-security/apt28-espionage-military-government | description=Symantec Security Response. (2018, October 04). APT28: New Espionage Operations Target Military and Government Organizations. Retrieved November 14, 2018.
+
+## S0559 SUNBURST (malware)
+STIX: malware--a8839c95-029f-44cf-8f3d-a3cf2039e927
+Modified: 2023-12-26T19:44:49.643Z
+Description: [SUNBURST](https://attack.mitre.org/software/S0559) is a trojanized DLL designed to fit within the SolarWinds Orion software update framework. It was used by [APT29](https://attack.mitre.org/groups/G0016) since at least February 2020.(Citation: SolarWinds Sunburst Sunspot Update January 2021)(Citation: Microsoft Deep Dive Solorigate January 2021)
+External references:
+  - source_name=mitre-attack | external_id=S0559 | url=https://attack.mitre.org/software/S0559 | description=
+  - source_name=SUNBURST | external_id= | url= | description=(Citation: FireEye SUNBURST Backdoor December 2020)
+  - source_name=Solorigate | external_id= | url= | description=(Citation: Microsoft Deep Dive Solorigate January 2021)
+  - source_name=FireEye SUNBURST Backdoor December 2020 | external_id= | url=https://www.fireeye.com/blog/threat-research/2020/12/evasive-attacker-leverages-solarwinds-supply-chain-compromises-with-sunburst-backdoor.html | description=FireEye. (2020, December 13). Highly Evasive Attacker Leverages SolarWinds Supply Chain to Compromise Multiple Global Victims With SUNBURST Backdoor. Retrieved January 4, 2021.
+  - source_name=Microsoft Deep Dive Solorigate January 2021 | external_id= | url=https://www.microsoft.com/security/blog/2021/01/20/deep-dive-into-the-solorigate-second-stage-activation-from-sunburst-to-teardrop-and-raindrop/ | description=MSTIC, CDOC, 365 Defender Research Team. (2021, January 20). Deep dive into the Solorigate second-stage activation: From SUNBURST to TEARDROP and Raindrop . Retrieved January 22, 2021.
+  - source_name=SolarWinds Sunburst Sunspot Update January 2021 | external_id= | url=https://orangematter.solarwinds.com/2021/01/11/new-findings-from-our-investigation-of-sunburst/ | description=Sudhakar Ramakrishna . (2021, January 11). New Findings From Our Investigation of SUNBURST. Retrieved January 13, 2021.
+
+# SOFTWARE USED BY GROUPS
+G0007 APT28 uses S0023 CHOPSTICK
+  relationship desc: (Citation: FireEye APT28)(Citation: Kaspersky Sofacy)(Citation: Securelist Sofacy Feb 2018)(Citation: Secureworks IRON TWILIGHT Active Measures March 2017)
+  relationship refs: ['https://web.archive.org/web/20151022204649/https://www.fireeye.com/content/dam/fireeye-www/global/en/current-threats/pdfs/rpt-apt28.pdf', 'https://securelist.com/a-slice-of-2017-sofacy-activity/83930/', 'https://securelist.com/sofacy-apt-hits-high-profile-targets-with-updated-toolset/72924/', 'https://www.secureworks.com/research/iron-twilight-supports-active-measures']
+G0016 APT29 uses S0559 SUNBURST
+  relationship desc: (Citation: FireEye SUNBURST Backdoor December 2020)(Citation: MSTIC NOBELIUM May 2021)(Citation: Secureworks IRON RITUAL Profile)
+  relationship refs: ['https://www.fireeye.com/blog/threat-research/2020/12/evasive-attacker-leverages-solarwinds-supply-chain-compromises-with-sunburst-backdoor.html', 'https://www.microsoft.com/security/blog/2021/05/27/new-sophisticated-email-based-attack-from-nobelium/', 'https://www.sophos.com/en-us/threat-profiles/iron-ritual']
+Software S0559 uses-technique count: 36
+Software S0023 uses-technique count: 19
+
+# SCORE 3 TECHNIQUES DETAILS
+
+## T1005 Data from Local System
+STIX: attack-pattern--3c4a2599-71ee-4405-ba1e-0e28414b4bc5
+Tactics: ['collection']
+Description: Adversaries may search local system sources, such as file systems, configuration files, local databases, virtual machine files, or process memory, to find files of interest and sensitive data prior to Exfiltration.
+
+Adversaries may do this using a [Command and Scripting Interpreter](https://attack.mitre.org/techniques/T1059), such as [cmd](https://attack.mitre.org/software/S0106) as well as a [Network Device CLI](https://attack.mitre.org/techniques/T1059/008), which have functionality to interact with the file system to gather information.(Citation: show_run_config_cmd_cisco) Adversaries may also use [Automated Collection](https://attack.mitre.org/techniques/T1119) on the local system.
+Procedure (G0007 APT28): [APT28](https://attack.mitre.org/groups/G0007) has retrieved internal documents from machines inside victim environments, including by using [Forfiles](https://attack.mitre.org/software/S0193) to stage documents before exfiltration.(Citation: Überwachung APT28 Forfiles June 2015)(Citation: DOJ GRU Indictment Jul 2018)(Citation: TrendMicro Pawn Storm 2019)(Citation: Cybersecurity Advisory GRU Brute Force Campaign July 2021)
+  proc ref: Überwachung APT28 Forfiles June 2015 | https://netzpolitik.org/2015/digital-attack-on-german-parliament-investigative-report-on-the-hack-of-the-left-party-infrastructure-in-bundestag/ | Guarnieri, C. (2015, June 19). Digital Attack on German Parliament: Investigative Report on the Hack of the Left Party Infrastructure in Bundestag. Retrieved January 22, 2018.
+  proc ref: TrendMicro Pawn Storm 2019 | https://documents.trendmicro.com/assets/white_papers/wp-pawn-storm-in-2019.pdf | Hacquebord, F. (n.d.). Pawn Storm in 2019 A Year of Scanning and Credential Phishing on High-Profile Targets. Retrieved December 29, 2020.
+  proc ref: DOJ GRU Indictment Jul 2018 | https://cdn.cnn.com/cnn/2018/images/07/13/gru.indictment.pdf | Mueller, R. (2018, July 13). Indictment - United States of America vs. VIKTOR BORISOVICH NETYKSHO, et al. Retrieved November 17, 2024.
+  proc ref: Cybersecurity Advisory GRU Brute Force Campaign July 2021 | https://media.defense.gov/2021/Jul/01/2002753896/-1/-1/1/CSA_GRU_GLOBAL_BRUTE_FORCE_CAMPAIGN_UOO158036-21.PDF | NSA, CISA, FBI, NCSC. (2021, July). Russian GRU Conducting Global Brute Force Campaign to Compromise Enterprise and Cloud Environments. Retrieved July 26, 2021.
+Procedure (G0016 APT29): [APT29](https://attack.mitre.org/groups/G0016) has stolen data from compromised hosts.(Citation: Mandiant APT29 Eye Spy Email Nov 22)
+  proc ref: Mandiant APT29 Eye Spy Email Nov 22 | https://www.mandiant.com/resources/blog/unc3524-eye-spy-email | Mandiant. (2022, May 2). UNC3524: Eye Spy on Your Email. Retrieved August 17, 2023.
+Procedure (G0010 Turla): [Turla](https://attack.mitre.org/groups/G0010) RPC backdoors can upload files from victim machines.(Citation: ESET Turla PowerShell May 2019)
+  proc ref: ESET Turla PowerShell May 2019 | https://www.welivesecurity.com/2019/05/29/turla-powershell-usage/ | Faou, M. and Dumont R.. (2019, May 29). A dive into Turla PowerShell usage. Retrieved June 14, 2019.
+Mitigation: M1057 Data Loss Prevention
+  Mitigation desc: Data Loss Prevention (DLP) involves implementing strategies and technologies to identify, categorize, monitor, and control the movement of sensitive data within an organization. This includes protecting data formats indicative of Personally Identifiable Information (PII), intellectual property, or financial data from unauthorized access, transmission, or exfiltration. DLP solutions integrate with network, endpoint, and cloud platforms to enforce security policies and prevent accidental or malici
+  Mitigation rel desc: Data loss prevention can restrict access to sensitive data and detect sensitive data that is unencrypted.
+
+## T1036.005 Match Legitimate Resource Name or Location
+STIX: attack-pattern--1c4e5d32-1fe9-4116-9d9d-59e3925bd6a2
+Tactics: ['stealth']
+Description: Adversaries may match or approximate the name or location of legitimate files, Registry keys, or other resources when naming/placing them. This is done for the sake of evading defenses and observation. 
+
+This may be done by placing an executable in a commonly trusted directory (ex: under System32) or giving it the name of a legitimate, trusted program (ex: `svchost.exe`). Alternatively, a Windows Registry key may be given a close approximation to a key used by a legitimate program. In containerized environments, a threat actor may create a resource in a trusted namespace or one that matches the naming convention of a container pod or cluster.(Citation: Aquasec Kubernetes Backdoor 2023)
+Procedure (G0007 APT28): [APT28](https://attack.mitre.org/groups/G0007) has changed extensions on files containing exfiltrated data to make them appear benign, and renamed a web shell instance to appear as a legitimate OWA page.(Citation: Cybersecurity Advisory GRU Brute Force Campaign July 2021)
+  proc ref: Cybersecurity Advisory GRU Brute Force Campaign July 2021 | https://media.defense.gov/2021/Jul/01/2002753896/-1/-1/1/CSA_GRU_GLOBAL_BRUTE_FORCE_CAMPAIGN_UOO158036-21.PDF | NSA, CISA, FBI, NCSC. (2021, July). Russian GRU Conducting Global Brute Force Campaign to Compromise Enterprise and Cloud Environments. Retrieved July 26, 2021.
+Procedure (G0016 APT29): [APT29](https://attack.mitre.org/groups/G0016) has renamed malicious DLLs with legitimate names to appear benign; they have also created an Azure AD certificate with a Common Name that matched the display name of the compromised service principal.(Citation: SentinelOne NobleBaron June 2021)(Citation: Mandiant APT29 Microsoft 365 2022)
+  proc ref: Mandiant APT29 Microsoft 365 2022 | https://www.mandiant.com/resources/blog/apt29-continues-targeting-microsoft | Douglas Bienstock. (2022, August 18). You Can’t Audit Me: APT29 Continues Targeting Microsoft 365. Retrieved February 23, 2023.
+  proc ref: SentinelOne NobleBaron June 2021 | https://labs.sentinelone.com/noblebaron-new-poisoned-installers-could-be-used-in-supply-chain-attacks/ | Guerrero-Saade, J. (2021, June 1). NobleBaron | New Poisoned Installers Could Be Used In Supply Chain Attacks. Retrieved August 4, 2021.
+Procedure (G0010 Turla): [Turla](https://attack.mitre.org/groups/G0010) has named components of [LunarWeb](https://attack.mitre.org/software/S1141) to mimic Zabbix agent logs.(Citation: ESET Turla Lunar toolset May 2024)
+  proc ref: ESET Turla Lunar toolset May 2024 | https://www.welivesecurity.com/en/eset-research/moon-backdoors-lunar-landing-diplomatic-missions/ | Jurčacko, F. (2024, May 15). To the Moon and back(doors): Lunar landing in diplomatic missions. Retrieved June 26, 2024.
+Mitigation: M1022 Restrict File and Directory Permissions
+  Mitigation desc: Restricting file and directory permissions involves setting access controls at the file system level to limit which users, groups, or processes can read, write, or execute files. By configuring permissions appropriately, organizations can reduce the attack surface for adversaries seeking to access sensitive data, plant malicious code, or tamper with system files.
+
+Enforce Least Privilege Permissions:
+
+- Remove unnecessary write permissions on sensitive files and directories.
+- Use file ownership
+  Mitigation rel desc: Use file system access controls to protect folders such as `C:\Windows\System32`.
+Mitigation: M1038 Execution Prevention
+  Mitigation desc: Prevent the execution of unauthorized or malicious code on systems by implementing application control, script blocking, and other execution prevention mechanisms. This ensures that only trusted and authorized code is executed, reducing the risk of malware and unauthorized actions. This mitigation can be implemented through the following measures:
+
+Application Control:
+
+- Use Case: Use tools like AppLocker or Windows Defender Application Control (WDAC) to create whitelists of authorized applicat
+  Mitigation rel desc: Use tools that restrict program execution via application control by attributes other than file name for common operating system utilities that are needed.
+Mitigation: M1045 Code Signing
+  Mitigation desc: Code Signing is a security process that ensures the authenticity and integrity of software by digitally signing executables, scripts, and other code artifacts. It prevents untrusted or malicious code from executing by verifying the digital signatures against trusted sources. Code signing protects against tampering, impersonation, and distribution of unauthorized or malicious software, forming a critical defense against supply chain and software exploitation attacks. This mitigation can be implem
+  Mitigation rel desc: Require signed binaries and images.
+
+## T1059.001 PowerShell
+STIX: attack-pattern--970a3432-3237-47ad-bcca-7d8cbb217736
+Tactics: ['execution']
+Description: Adversaries may abuse PowerShell commands and scripts for execution. PowerShell is a powerful interactive command-line interface and scripting environment included in the Windows operating system.(Citation: TechNet PowerShell) PowerShell can also be installed on Linux and macOS.(Citation: Powershell installation) Adversaries can use PowerShell to perform a number of actions, including discovery of information and execution of code. Examples include the <code>Start-Process</code> cmdlet which can be used to run an executable and the <code>Invoke-Command</code> cmdlet which runs a command locally or on a remote computer (though administrator permissions are required to use PowerShell to connect to remote systems).
+
+PowerShell may also be used to download and run executables from the Internet
+Procedure (G0007 APT28): [APT28](https://attack.mitre.org/groups/G0007) downloads and executes PowerShell scripts and performs PowerShell commands.(Citation: Palo Alto Sofacy 06-2018)(Citation: TrendMicro Pawn Storm Dec 2020)(Citation: Cybersecurity Advisory GRU Brute Force Campaign July 2021)
+  proc ref: Palo Alto Sofacy 06-2018 | https://researchcenter.paloaltonetworks.com/2018/06/unit42-sofacy-groups-parallel-attacks/ | Lee, B., Falcone, R. (2018, June 06). Sofacy Group’s Parallel Attacks. Retrieved June 18, 2018.
+  proc ref: TrendMicro Pawn Storm Dec 2020 | https://www.trendmicro.com/en_us/research/20/l/pawn-storm-lack-of-sophistication-as-a-strategy.html | Hacquebord, F., Remorin, L. (2020, December 17). Pawn Storm’s Lack of Sophistication as a Strategy. Retrieved January 13, 2021.
+  proc ref: Cybersecurity Advisory GRU Brute Force Campaign July 2021 | https://media.defense.gov/2021/Jul/01/2002753896/-1/-1/1/CSA_GRU_GLOBAL_BRUTE_FORCE_CAMPAIGN_UOO158036-21.PDF | NSA, CISA, FBI, NCSC. (2021, July). Russian GRU Conducting Global Brute Force Campaign to Compromise Enterprise and Cloud Environments. Retrieved July 26, 2021.
+Procedure (G0016 APT29): [APT29](https://attack.mitre.org/groups/G0016) has used encoded PowerShell scripts uploaded to [CozyCar](https://attack.mitre.org/software/S0046) installations to download and install [SeaDuke](https://attack.mitre.org/software/S0053).(Citation: Symantec Seaduke 2015)(Citation: Mandiant No Easy Breach)(Citation: ESET T3 Threat Report 2021)(Citation: Secureworks IRON HEMLOCK Profile)
+  proc ref: Mandiant No Easy Breach | https://www.slideshare.net/slideshow/no-easy-breach-derby-con-2016/66447908 | Dunwoody, M. and Carr, N.. (2016, September 27). No Easy Breach DerbyCon 2016. Retrieved September 12, 2024.
+  proc ref: ESET T3 Threat Report 2021 | https://www.welivesecurity.com/wp-content/uploads/2022/02/eset_threat_report_t32021.pdf | ESET. (2022, February). THREAT REPORT T3 2021. Retrieved February 10, 2022.
+  proc ref: Secureworks IRON HEMLOCK Profile | http://www.secureworks.com/research/threat-profiles/iron-hemlock | Secureworks CTU. (n.d.). IRON HEMLOCK. Retrieved February 22, 2022.
+  proc ref: Symantec Seaduke 2015 | https://web.archive.org/web/20150717011546/http://www.symantec.com/connect/blogs/forkmeiamfamous-seaduke-latest-weapon-duke-armory | Symantec Security Response. (2015, July 13). “Forkmeiamfamous”: Seaduke, latest weapon in the Duke armory. Retrieved July 22, 2015.
+Procedure (G0010 Turla): [Turla](https://attack.mitre.org/groups/G0010) has used PowerShell to execute commands/scripts, in some cases via a custom executable or code from [Empire](https://attack.mitre.org/software/S0363)'s PSInject.(Citation: ESET Turla Mosquito May 2018)(Citation: ESET Turla PowerShell May 2019)(Citation: Symantec Waterbug Jun 2019) [Turla](https://attack.mitre.org/groups/G0010) has also used PowerShell scripts to load and execute malware in memory.
+  proc ref: ESET Turla Mosquito May 2018 | https://www.welivesecurity.com/2018/05/22/turla-mosquito-shift-towards-generic-tools/ | ESET Research. (2018, May 22). Turla Mosquito: A shift towards more generic tools. Retrieved July 3, 2018.
+  proc ref: ESET Turla PowerShell May 2019 | https://www.welivesecurity.com/2019/05/29/turla-powershell-usage/ | Faou, M. and Dumont R.. (2019, May 29). A dive into Turla PowerShell usage. Retrieved June 14, 2019.
+  proc ref: Symantec Waterbug Jun 2019 | https://www.symantec.com/blogs/threat-intelligence/waterbug-espionage-governments | Symantec DeepSight Adversary Intelligence Team. (2019, June 20). Waterbug: Espionage Group Rolls Out Brand-New Toolset in Attacks Against Governments. Retrieved July 8, 2019.
+Mitigation: M1042 Disable or Remove Feature or Program
+  Mitigation desc: Disable or remove unnecessary and potentially vulnerable software, features, or services to reduce the attack surface and prevent abuse by adversaries. This involves identifying software or features that are no longer needed or that could be exploited and ensuring they are either removed or properly disabled. This mitigation can be implemented through the following measures: 
+
+Remove Legacy Software:
+
+- Use Case: Disable or remove older versions of software that no longer receive updates or secu
+  Mitigation rel desc: It may be possible to remove PowerShell from systems when not needed, but a review should be performed to assess the impact to an environment, since it could be in use for many legitimate purposes and administrative functions.
+
+Disable/restrict the WinRM Service to help prevent uses of PowerShell for remote execution.
+Mitigation: M1049 Antivirus/Antimalware
+  Mitigation desc: Antivirus/Antimalware solutions utilize signatures, heuristics, and behavioral analysis to detect, block, and remediate malicious software, including viruses, trojans, ransomware, and spyware. These solutions continuously monitor endpoints and systems for known malicious patterns and suspicious behaviors that indicate compromise. Antivirus/Antimalware software should be deployed across all devices, with automated updates to ensure protection against the latest threats. This mitigation can be imp
+  Mitigation rel desc: Anti-virus can be used to automatically quarantine suspicious files.
+Mitigation: M1045 Code Signing
+  Mitigation desc: Code Signing is a security process that ensures the authenticity and integrity of software by digitally signing executables, scripts, and other code artifacts. It prevents untrusted or malicious code from executing by verifying the digital signatures against trusted sources. Code signing protects against tampering, impersonation, and distribution of unauthorized or malicious software, forming a critical defense against supply chain and software exploitation attacks. This mitigation can be implem
+  Mitigation rel desc: Set PowerShell execution policy to execute only signed scripts.
+Mitigation: M1026 Privileged Account Management
+  Mitigation desc: Privileged Account Management focuses on implementing policies, controls, and tools to securely manage privileged accounts (e.g., SYSTEM, root, or administrative accounts). This includes restricting access, limiting the scope of permissions, monitoring privileged account usage, and ensuring accountability through logging and auditing.This mitigation can be implemented through the following measures:
+
+Account Permissions and Roles:
+
+- Implement RBAC and least privilege principles to allocate perm
+  Mitigation rel desc: When PowerShell is necessary, consider restricting PowerShell execution policy to administrators. Be aware that there are methods of bypassing the PowerShell execution policy, depending on environment configuration.(Citation: Netspi PowerShell Execution Policy Bypass)
+
+PowerShell JEA (Just Enough Administration) may also be used to sandbox administration and limit what commands admins/users can execute through remote PowerShell sessions.(Citation: Microsoft PS JEA)
+Mitigation: M1038 Execution Prevention
+  Mitigation desc: Prevent the execution of unauthorized or malicious code on systems by implementing application control, script blocking, and other execution prevention mechanisms. This ensures that only trusted and authorized code is executed, reducing the risk of malware and unauthorized actions. This mitigation can be implemented through the following measures:
+
+Application Control:
+
+- Use Case: Use tools like AppLocker or Windows Defender Application Control (WDAC) to create whitelists of authorized applicat
+  Mitigation rel desc: Use application control where appropriate. PowerShell Constrained Language mode can be used to restrict access to sensitive or otherwise dangerous language elements such as those used to execute arbitrary Windows APIs or files (e.g., `Add-Type`).(Citation: Microsoft PowerShell CLM)
+
+## T1068 Exploitation for Privilege Escalation
+STIX: attack-pattern--b21c3b2d-02e6-45b1-980b-e69051040839
+Tactics: ['privilege-escalation']
+Description: Adversaries may exploit software vulnerabilities in an attempt to elevate privileges. Exploitation of a software vulnerability occurs when an adversary takes advantage of a programming error in a program, service, or within the operating system software or kernel itself to execute adversary-controlled code. Security constructs such as permission levels will often hinder access to information and use of certain techniques, so adversaries will likely need to perform privilege escalation to include use of software exploitation to circumvent those restrictions.
+
+When initially gaining access to a system, an adversary may be operating within a lower privileged process which will prevent them from accessing certain resources on the system. Vulnerabilities may exist, usually in operating system c
+Procedure (G0007 APT28): [APT28](https://attack.mitre.org/groups/G0007) has exploited CVE-2014-4076, CVE-2015-2387, CVE-2015-1701, CVE-2017-0263, and CVE-2022-38028 to escalate privileges.(Citation: Bitdefender APT28 Dec 2015)(Citation: Microsoft SIR Vol 19)(Citation: Securelist Sofacy Feb 2018)(Citation: Nearest Neighbor Volexity)
+  proc ref: Microsoft SIR Vol 19 | http://download.microsoft.com/download/4/4/C/44CDEF0E-7924-4787-A56A-16261691ACE3/Microsoft_Security_Intelligence_Report_Volume_19_English.pdf | Anthe, C. et al. (2015, October 19). Microsoft Security Intelligence Report Volume 19. Retrieved December 23, 2015.
+  proc ref: Bitdefender APT28 Dec 2015 | https://download.bitdefender.com/resources/media/materials/white-papers/en/Bitdefender_In-depth_analysis_of_APT28%E2%80%93The_Political_Cyber-Espionage.pdf | Bitdefender. (2015, December). APT28 Under the Scope. Retrieved February 23, 2017.
+  proc ref: Securelist Sofacy Feb 2018 | https://securelist.com/a-slice-of-2017-sofacy-activity/83930/ | Kaspersky Lab's Global Research & Analysis Team. (2018, February 20). A Slice of 2017 Sofacy Activity. Retrieved November 27, 2018.
+  proc ref: Nearest Neighbor Volexity | https://www.volexity.com/blog/2024/11/22/the-nearest-neighbor-attack-how-a-russian-apt-weaponized-nearby-wi-fi-networks-for-covert-access/ | Koessel, Sean. Adair, Steven. Lancaster, Tom. (2024, November 22). The Nearest Neighbor Attack: How A Russian APT Weaponized Nearby Wi-Fi Networks for Covert Access. Retrieved February 25, 2025.
+Procedure (G0016 APT29): [APT29](https://attack.mitre.org/groups/G0016) has exploited CVE-2021-36934 to escalate privileges on a compromised host.(Citation: ESET T3 Threat Report 2021)
+  proc ref: ESET T3 Threat Report 2021 | https://www.welivesecurity.com/wp-content/uploads/2022/02/eset_threat_report_t32021.pdf | ESET. (2022, February). THREAT REPORT T3 2021. Retrieved February 10, 2022.
+Procedure (G0010 Turla): [Turla](https://attack.mitre.org/groups/G0010) has exploited vulnerabilities in the VBoxDrv.sys driver to obtain kernel mode privileges.(Citation: Unit42 AcidBox June 2020)
+  proc ref: Unit42 AcidBox June 2020 | https://unit42.paloaltonetworks.com/acidbox-rare-malware/ | Reichel, D. and Idrizovic, E. (2020, June 17). AcidBox: Rare Malware Repurposing Turla Group Exploit Targeted Russian Organizations. Retrieved March 16, 2021.
+Mitigation: M1051 Update Software
+  Mitigation desc: Software updates ensure systems are protected against known vulnerabilities by applying patches and upgrades provided by vendors. Regular updates reduce the attack surface and prevent adversaries from exploiting known security gaps. This includes patching operating systems, applications, drivers, and firmware. This mitigation can be implemented through the following measures:
+
+Regular Operating System Updates
+
+- Implementation: Apply the latest Windows security updates monthly using WSUS (Window
+  Mitigation rel desc: Update software regularly by employing patch management for internal enterprise endpoints and servers.
+Mitigation: M1050 Exploit Protection
+  Mitigation desc: Deploy capabilities that detect, block, and mitigate conditions indicative of software exploits. These capabilities aim to prevent exploitation by addressing vulnerabilities, monitoring anomalous behaviors, and applying exploit-mitigation techniques to harden systems and software.
+
+Operating System Exploit Protections:
+
+- Use Case: Enable built-in exploit protection features provided by modern operating systems, such as Microsoft's Exploit Protection, which includes techniques like Data Executio
+  Mitigation rel desc: Security applications that look for behavior used during exploitation such as Windows Defender Exploit Guard (WDEG) and the Enhanced Mitigation Experience Toolkit (EMET) can be used to mitigate some exploitation behavior. (Citation: TechNet Moving Beyond EMET) Control flow integrity checking is another way to potentially identify and stop a software exploit from occurring. (Citation: Wikipedia Control Flow Integrity) Many of these protections depend on the architecture and target application bin
+Mitigation: M1048 Application Isolation and Sandboxing
+  Mitigation desc: Application Isolation and Sandboxing refers to the technique of restricting the execution of code to a controlled and isolated environment (e.g., a virtual environment, container, or sandbox). This method prevents potentially malicious code from affecting the rest of the system or network by limiting access to sensitive resources and critical operations. The goal is to contain threats and minimize their impact. This mitigation can be implemented through the following measures:
+
+Browser Sandboxin
+  Mitigation rel desc: Make it difficult for adversaries to advance their operation through exploitation of undiscovered or unpatched vulnerabilities by using sandboxing. Other types of virtualization and application microsegmentation may also mitigate the impact of some types of exploitation. Risks of additional exploits and weaknesses in these systems may still exist. (Citation: Ars Technica Pwn2Own 2017 VM Escape)
+Mitigation: M1019 Threat Intelligence Program
+  Mitigation desc: A Threat Intelligence Program enables organizations to proactively identify, analyze, and act on cyber threats by leveraging internal and external data sources. The program supports decision-making processes, prioritizes defenses, and improves incident response by delivering actionable intelligence tailored to the organization's risk profile and operational environment. This mitigation can be implemented through the following measures:
+
+Establish a Threat Intelligence Team:
+
+- Form a dedicated t
+  Mitigation rel desc: Develop a robust cyber threat intelligence capability to determine what types and levels of threat may use software exploits and 0-days against a particular organization.
+Mitigation: M1038 Execution Prevention
+  Mitigation desc: Prevent the execution of unauthorized or malicious code on systems by implementing application control, script blocking, and other execution prevention mechanisms. This ensures that only trusted and authorized code is executed, reducing the risk of malware and unauthorized actions. This mitigation can be implemented through the following measures:
+
+Application Control:
+
+- Use Case: Use tools like AppLocker or Windows Defender Application Control (WDAC) to create whitelists of authorized applicat
+  Mitigation rel desc: Consider blocking the execution of known vulnerable drivers that adversaries may exploit to execute code in kernel mode. Validate driver block rules in audit mode to ensure stability prior to production deployment.(Citation: Microsoft Driver Block Rules)
+
+## T1105 Ingress Tool Transfer
+STIX: attack-pattern--e6919abc-99f9-4c6c-95a5-14761e7b2add
+Tactics: ['command-and-control']
+Description: Adversaries may transfer tools or other files from an external system into a compromised environment. Tools or files may be copied from an external adversary-controlled system to the victim network through the command and control channel or through alternate protocols such as [ftp](https://attack.mitre.org/software/S0095). Once present, adversaries may also transfer/spread tools between victim devices within a compromised environment (i.e. [Lateral Tool Transfer](https://attack.mitre.org/techniques/T1570)). 
+
+On Windows, adversaries may use various utilities to download tools, such as `copy`, `finger`, [certutil](https://attack.mitre.org/software/S0160), and [PowerShell](https://attack.mitre.org/techniques/T1059/001) commands such as <code>IEX(New-Object Net.WebClient).downloadString()</co
+Procedure (G0007 APT28): [APT28](https://attack.mitre.org/groups/G0007) has downloaded additional files, including by using a first-stage downloader to contact the C2 server to obtain the second-stage implant.(Citation: Bitdefender APT28 Dec 2015)(Citation: Unit 42 Playbook Dec 2017)(Citation: Accenture SNAKEMACKEREL Nov 2018)(Citation: TrendMicro Pawn Storm Dec 2020)(Citation: Cybersecurity Advisory GRU Brute Force Campaign July 2021)
+  proc ref: Accenture SNAKEMACKEREL Nov 2018 | https://www.accenture.com/t20181129T203820Z__w__/us-en/_acnmedia/PDF-90/Accenture-snakemackerel-delivers-zekapab-malware.pdf#zoom=50 | Accenture Security. (2018, November 29). SNAKEMACKEREL. Retrieved April 15, 2019.
+  proc ref: Bitdefender APT28 Dec 2015 | https://download.bitdefender.com/resources/media/materials/white-papers/en/Bitdefender_In-depth_analysis_of_APT28%E2%80%93The_Political_Cyber-Espionage.pdf | Bitdefender. (2015, December). APT28 Under the Scope. Retrieved February 23, 2017.
+  proc ref: TrendMicro Pawn Storm Dec 2020 | https://www.trendmicro.com/en_us/research/20/l/pawn-storm-lack-of-sophistication-as-a-strategy.html | Hacquebord, F., Remorin, L. (2020, December 17). Pawn Storm’s Lack of Sophistication as a Strategy. Retrieved January 13, 2021.
+  proc ref: Cybersecurity Advisory GRU Brute Force Campaign July 2021 | https://media.defense.gov/2021/Jul/01/2002753896/-1/-1/1/CSA_GRU_GLOBAL_BRUTE_FORCE_CAMPAIGN_UOO158036-21.PDF | NSA, CISA, FBI, NCSC. (2021, July). Russian GRU Conducting Global Brute Force Campaign to Compromise Enterprise and Cloud Environments. Retrieved July 26, 2021.
+  proc ref: Unit 42 Playbook Dec 2017 | https://web.archive.org/web/20230702043312/https://pan-unit42.github.io/playbook_viewer/ | Unit 42. (2017, December 15). Unit 42 Playbook Viewer. Retrieved December 20, 2017.
+Procedure (G0016 APT29): [APT29](https://attack.mitre.org/groups/G0016) has downloaded additional tools and malware onto compromised networks.(Citation: Mandiant No Easy Breach)(Citation: PWC WellMess July 2020)(Citation: F-Secure The Dukes)(Citation: Mandiant APT29 Eye Spy Email Nov 22)
+  proc ref: Mandiant No Easy Breach | https://www.slideshare.net/slideshow/no-easy-breach-derby-con-2016/66447908 | Dunwoody, M. and Carr, N.. (2016, September 27). No Easy Breach DerbyCon 2016. Retrieved September 12, 2024.
+  proc ref: F-Secure The Dukes | https://www.f-secure.com/documents/996508/1030745/dukes_whitepaper.pdf | F-Secure Labs. (2015, September 17). The Dukes: 7 years of Russian cyberespionage. Retrieved December 10, 2015.
+  proc ref: Mandiant APT29 Eye Spy Email Nov 22 | https://www.mandiant.com/resources/blog/unc3524-eye-spy-email | Mandiant. (2022, May 2). UNC3524: Eye Spy on Your Email. Retrieved August 17, 2023.
+  proc ref: PWC WellMess July 2020 | https://www.pwc.co.uk/issues/cyber-security-services/insights/cleaning-up-after-wellmess.html | PWC. (2020, July 16). How WellMess malware has been used to target COVID-19 vaccines. Retrieved September 24, 2020.
+Procedure (G0010 Turla): [Turla](https://attack.mitre.org/groups/G0010) has used shellcode to download Meterpreter after compromising a victim.(Citation: ESET Turla Mosquito May 2018)
+  proc ref: ESET Turla Mosquito May 2018 | https://www.welivesecurity.com/2018/05/22/turla-mosquito-shift-towards-generic-tools/ | ESET Research. (2018, May 22). Turla Mosquito: A shift towards more generic tools. Retrieved July 3, 2018.
+Mitigation: M1031 Network Intrusion Prevention
+  Mitigation desc: Use intrusion detection signatures to block traffic at network boundaries.
+  Mitigation rel desc: Network intrusion detection and prevention systems that use network signatures to identify traffic for specific adversary malware or unusual data transfer over known protocols like FTP can be used to mitigate activity at the network level. Signatures are often for unique indicators within protocols and may be based on the specific obfuscation technique used by a particular adversary or tool, and will likely be different across various malware families and versions. Adversaries will likely change
+Mitigation: M1037 Filter Network Traffic
+  Mitigation desc: Employ network appliances and endpoint software to filter ingress, egress, and lateral network traffic. This includes protocol-based filtering, enforcing firewall rules, and blocking or restricting traffic based on predefined conditions to limit adversary movement and data exfiltration. This mitigation can be implemented through the following measures:
+
+Ingress Traffic Filtering:
+
+- Use Case: Configure network firewalls to allow traffic only from authorized IP addresses to public-facing servers.
+  Mitigation rel desc: Use network filtering to block outbound traffic from compromised systems to unapproved external destinations. Restricting access to known, trusted IP addresses and protocols can prevent attackers from downloading malicious tools or payloads onto compromised servers after gaining initial access.
+
+## T1204.001 Malicious Link
+STIX: attack-pattern--ef67e13e-5598-4adc-bdb2-998225874fa9
+Tactics: ['execution']
+Description: An adversary may rely upon a user clicking a malicious link in order to gain execution. Users may be subjected to social engineering to get them to click on a link that will lead to code execution. This user action will typically be observed as follow-on behavior from [Spearphishing Link](https://attack.mitre.org/techniques/T1566/002). Clicking on a link may also lead to other execution techniques such as exploitation of a browser or application vulnerability via [Exploitation for Client Execution](https://attack.mitre.org/techniques/T1203). Links may also lead users to download files that require execution via [Malicious File](https://attack.mitre.org/techniques/T1204/002).
+Procedure (G0007 APT28): [APT28](https://attack.mitre.org/groups/G0007) has tricked unwitting recipients into clicking on malicious hyperlinks within emails crafted to resemble trustworthy senders.(Citation: US District Court Indictment GRU Oct 2018)(Citation: Secureworks IRON TWILIGHT Active Measures March 2017)
+  proc ref: US District Court Indictment GRU Oct 2018 | https://www.justice.gov/opa/page/file/1098481/download | Brady, S . (2018, October 3). Indictment - United States vs Aleksei Sergeyevich Morenets, et al.. Retrieved October 1, 2020.
+  proc ref: Secureworks IRON TWILIGHT Active Measures March 2017 | https://www.secureworks.com/research/iron-twilight-supports-active-measures | Secureworks CTU. (2017, March 30). IRON TWILIGHT Supports Active Measures. Retrieved February 28, 2022.
+Procedure (G0016 APT29): [APT29](https://attack.mitre.org/groups/G0016) has used various forms of spearphishing attempting to get a user to click on a malicious link.(Citation: MSTIC NOBELIUM May 2021)(Citation: Secureworks IRON RITUAL USAID Phish May 2021)
+  proc ref: MSTIC NOBELIUM May 2021 | https://www.microsoft.com/security/blog/2021/05/27/new-sophisticated-email-based-attack-from-nobelium/ | Microsoft Threat Intelligence Center (MSTIC). (2021, May 27). New sophisticated email-based attack from NOBELIUM. Retrieved May 28, 2021.
+  proc ref: Secureworks IRON RITUAL USAID Phish May 2021 | https://www.secureworks.com/blog/usaid-themed-phishing-campaign-leverages-us-elections-lure | Secureworks CTU. (2021, May 28). USAID-Themed Phishing Campaign Leverages U.S. Elections Lure. Retrieved February 24, 2022.
+Procedure (G0010 Turla): [Turla](https://attack.mitre.org/groups/G0010) has used spearphishing via a link to get users to download and run their malware.(Citation: ESET Turla Mosquito Jan 2018)
+  proc ref: ESET Turla Mosquito Jan 2018 | https://www.welivesecurity.com/wp-content/uploads/2018/01/ESET_Turla_Mosquito.pdf | ESET, et al. (2018, January). Diplomats in Eastern Europe bitten by a Turla mosquito. Retrieved July 3, 2018.
+Mitigation: M1031 Network Intrusion Prevention
+  Mitigation desc: Use intrusion detection signatures to block traffic at network boundaries.
+  Mitigation rel desc: If a link is being visited by a user, network intrusion prevention systems and systems designed to scan and remove malicious downloads can be used to block activity.
+Mitigation: M1017 User Training
+  Mitigation desc: User Training involves educating employees and contractors on recognizing, reporting, and preventing cyber threats that rely on human interaction, such as phishing, social engineering, and other manipulative techniques. Comprehensive training programs create a human firewall by empowering users to be an active component of the organization's cybersecurity defenses. This mitigation can be implemented through the following measures:
+
+Create Comprehensive Training Programs:
+
+- Design training modul
+  Mitigation rel desc: Use user training as a way to bring awareness to common phishing and spearphishing techniques and how to raise suspicion for potentially malicious events.
+Mitigation: M1021 Restrict Web-Based Content
+  Mitigation desc: Restricting web-based content involves enforcing policies and technologies that limit access to potentially malicious websites, unsafe downloads, and unauthorized browser behaviors. This can include URL filtering, download restrictions, script blocking, and extension control to protect against exploitation, phishing, and malware delivery. This mitigation can be implemented through the following measures:
+
+Deploy Web Proxy Filtering:
+
+- Use solutions to filter web traffic based on categories, rep
+  Mitigation rel desc: If a link is being visited by a user, block unknown or unused files in transit by default that should not be downloaded or by policy from suspicious sites as a best practice to prevent some vectors, such as .scr, .exe, .pif, .cpl, etc. Some download scanning devices can open and analyze compressed and encrypted formats, such as zip and rar that may be used to conceal malicious files.
+
+## T1547.001 Registry Run Keys / Startup Folder
+STIX: attack-pattern--9efb1ea7-c37b-4595-9640-b7680cd84279
+Tactics: ['persistence', 'privilege-escalation']
+Description: Adversaries may achieve persistence by adding a program to a startup folder or referencing it with a Registry run key. Adding an entry to the "run keys" in the Registry or startup folder will cause the program referenced to be executed when a user logs in.(Citation: Microsoft Run Key) These programs will be executed under the context of the user and will have the account's associated permissions level.
+
+The following run keys are created by default on Windows systems:
+
+* <code>HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Run</code>
+* <code>HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\RunOnce</code>
+* <code>HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\Run</code>
+* <code>HKEY_LOCAL_MACHINE\Software\Microsoft\Windows\CurrentVersion\RunOnce</code>
+
+Procedure (G0007 APT28): [APT28](https://attack.mitre.org/groups/G0007) has deployed malware that has copied itself to the startup directory for persistence.(Citation: TrendMicro Pawn Storm Dec 2020)
+  proc ref: TrendMicro Pawn Storm Dec 2020 | https://www.trendmicro.com/en_us/research/20/l/pawn-storm-lack-of-sophistication-as-a-strategy.html | Hacquebord, F., Remorin, L. (2020, December 17). Pawn Storm’s Lack of Sophistication as a Strategy. Retrieved January 13, 2021.
+Procedure (G0016 APT29): [APT29](https://attack.mitre.org/groups/G0016) added Registry Run keys to establish persistence.(Citation: Mandiant No Easy Breach)
+  proc ref: Mandiant No Easy Breach | https://www.slideshare.net/slideshow/no-easy-breach-derby-con-2016/66447908 | Dunwoody, M. and Carr, N.. (2016, September 27). No Easy Breach DerbyCon 2016. Retrieved September 12, 2024.
+Procedure (G0010 Turla): A [Turla](https://attack.mitre.org/groups/G0010) Javascript backdoor added a local_update_check value under the Registry key <code>HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Run</code> to establish persistence. Additionally, a [Turla](https://attack.mitre.org/groups/G0010) custom executable containing Metasploit shellcode is saved to the Startup folder to gain persistence.(Citation: ESET Turla Mosquito Jan 2018)(Citation: ESET Turla Mosquito May 2018)(Citation: ESET Turla Lunar toolset May 2024)
+  proc ref: ESET Turla Mosquito May 2018 | https://www.welivesecurity.com/2018/05/22/turla-mosquito-shift-towards-generic-tools/ | ESET Research. (2018, May 22). Turla Mosquito: A shift towards more generic tools. Retrieved July 3, 2018.
+  proc ref: ESET Turla Mosquito Jan 2018 | https://www.welivesecurity.com/wp-content/uploads/2018/01/ESET_Turla_Mosquito.pdf | ESET, et al. (2018, January). Diplomats in Eastern Europe bitten by a Turla mosquito. Retrieved July 3, 2018.
+  proc ref: ESET Turla Lunar toolset May 2024 | https://www.welivesecurity.com/en/eset-research/moon-backdoors-lunar-landing-diplomatic-missions/ | Jurčacko, F. (2024, May 15). To the Moon and back(doors): Lunar landing in diplomatic missions. Retrieved June 26, 2024.
+
+## T1583.006 Web Services
+STIX: attack-pattern--88d31120-5bc7-4ce3-a9c0-7cf147be8e54
+Tactics: ['resource-development']
+Description: Adversaries may register for web services that can be used during targeting. A variety of popular websites exist for adversaries to register for a web-based service that can be abused during later stages of the adversary lifecycle, such as during Command and Control ([Web Service](https://attack.mitre.org/techniques/T1102)), [Exfiltration Over Web Service](https://attack.mitre.org/techniques/T1567), or [Phishing](https://attack.mitre.org/techniques/T1566). Using common services, such as those offered by Google, GitHub, or Twitter, makes it easier for adversaries to hide in expected noise.(Citation: FireEye APT29)(Citation: Hacker News GitHub Abuse 2024) By utilizing a web service, adversaries can make it difficult to physically tie back operations to them.
+Procedure (G0007 APT28): [APT28](https://attack.mitre.org/groups/G0007) has used newly-created Blogspot pages for credential harvesting operations.(Citation: Google TAG Ukraine Threat Landscape March 2022)
+  proc ref: Google TAG Ukraine Threat Landscape March 2022 | https://blog.google/threat-analysis-group/update-threat-landscape-ukraine | Huntley, S. (2022, March 7). An update on the threat landscape. Retrieved March 16, 2022.
+Procedure (G0016 APT29): [APT29](https://attack.mitre.org/groups/G0016) has registered algorithmically generated Twitter handles that are used for C2 by malware, such as [HAMMERTOSS](https://attack.mitre.org/software/S0037). [APT29](https://attack.mitre.org/groups/G0016) has also used legitimate web services such as Dropbox and Constant Contact in their operations.(Citation: FireEye APT29)(Citation: MSTIC NOBELIUM May 2021)
+  proc ref: FireEye APT29 | https://services.google.com/fh/files/misc/rpt-apt29-hammertoss-stealthy-tactics-define-en.pdf | FireEye Labs. (2015, July). HAMMERTOSS: Stealthy Tactics Define a Russian Cyber Threat Group. Retrieved November 17, 2024.
+  proc ref: MSTIC NOBELIUM May 2021 | https://www.microsoft.com/security/blog/2021/05/27/new-sophisticated-email-based-attack-from-nobelium/ | Microsoft Threat Intelligence Center (MSTIC). (2021, May 27). New sophisticated email-based attack from NOBELIUM. Retrieved May 28, 2021.
+Procedure (G0010 Turla): [Turla](https://attack.mitre.org/groups/G0010) has created web accounts including Dropbox and GitHub for C2 and document exfiltration.(Citation: ESET Crutch December 2020)
+  proc ref: ESET Crutch December 2020 | https://www.welivesecurity.com/2020/12/02/turla-crutch-keeping-back-door-open/ | Faou, M. (2020, December 2). Turla Crutch: Keeping the “back door” open. Retrieved December 4, 2020.
+Mitigation: M1056 Pre-compromise
+  Mitigation desc: Pre-compromise mitigations involve proactive measures and defenses implemented to prevent adversaries from successfully identifying and exploiting weaknesses during the Reconnaissance and Resource Development phases of an attack. These activities focus on reducing an organization's attack surface, identify adversarial preparation efforts, and increase the difficulty for attackers to conduct successful operations. This mitigation can be implemented through the following measures:
+
+Limit Informati
+  Mitigation rel desc: This technique cannot be easily mitigated with preventive controls since it is based on behaviors performed outside of the scope of enterprise defenses and controls.
+
+## T1588.002 Tool
+STIX: attack-pattern--a2fdce72-04b2-409a-ac10-cc1695f4fce0
+Tactics: ['resource-development']
+Description: Adversaries may buy, steal, or download software tools that can be used during targeting. Tools can be open or closed source, free or commercial. A tool can be used for malicious purposes by an adversary, but (unlike malware) were not intended to be used for those purposes (ex: [PsExec](https://attack.mitre.org/software/S0029)). 
+
+Adversaries may obtain tools to support their operations, including to support execution of post-compromise behaviors. Tools may also be leveraged for testing – for example, evaluating malware against commercial antivirus or endpoint detection and response (EDR) applications.(Citation: Forescout Conti Leaks 2022)(Citation: Sentinel Labs Top Tier Target 2025)
+
+Tool acquisition may involve the procurement of commercial software licenses, including for red teaming t
+Procedure (G0007 APT28): [APT28](https://attack.mitre.org/groups/G0007) has obtained and used open-source tools like [Koadic](https://attack.mitre.org/software/S0250), [Mimikatz](https://attack.mitre.org/software/S0002), and [Responder](https://attack.mitre.org/software/S0174).(Citation: Palo Alto Sofacy 06-2018)(Citation: Securelist Sofacy Feb 2018)(Citation: FireEye APT28 Hospitality Aug 2017)
+  proc ref: Securelist Sofacy Feb 2018 | https://securelist.com/a-slice-of-2017-sofacy-activity/83930/ | Kaspersky Lab's Global Research & Analysis Team. (2018, February 20). A Slice of 2017 Sofacy Activity. Retrieved November 27, 2018.
+  proc ref: Palo Alto Sofacy 06-2018 | https://researchcenter.paloaltonetworks.com/2018/06/unit42-sofacy-groups-parallel-attacks/ | Lee, B., Falcone, R. (2018, June 06). Sofacy Group’s Parallel Attacks. Retrieved June 18, 2018.
+  proc ref: FireEye APT28 Hospitality Aug 2017 | https://web.archive.org/web/20171202185937/https://www.fireeye.com/blog/threat-research/2017/08/apt28-targets-hospitality-sector.html | Smith, L. and Read, B.. (2017, August 11). APT28 Targets Hospitality Sector, Presents Threat to Travelers. Retrieved November 17, 2024.
+Procedure (G0016 APT29): [APT29](https://attack.mitre.org/groups/G0016) has obtained and used a variety of tools including [Mimikatz](https://attack.mitre.org/software/S0002), [SDelete](https://attack.mitre.org/software/S0195), [Tor](https://attack.mitre.org/software/S0183), [meek](https://attack.mitre.org/software/S0175), and [Cobalt Strike](https://attack.mitre.org/software/S0154).(Citation: Mandiant No Easy Breach)(Citation: F-Secure The Dukes)(Citation: Mandiant APT29 Eye Spy Email Nov 22)
+  proc ref: Mandiant No Easy Breach | https://www.slideshare.net/slideshow/no-easy-breach-derby-con-2016/66447908 | Dunwoody, M. and Carr, N.. (2016, September 27). No Easy Breach DerbyCon 2016. Retrieved September 12, 2024.
+  proc ref: F-Secure The Dukes | https://www.f-secure.com/documents/996508/1030745/dukes_whitepaper.pdf | F-Secure Labs. (2015, September 17). The Dukes: 7 years of Russian cyberespionage. Retrieved December 10, 2015.
+  proc ref: Mandiant APT29 Eye Spy Email Nov 22 | https://www.mandiant.com/resources/blog/unc3524-eye-spy-email | Mandiant. (2022, May 2). UNC3524: Eye Spy on Your Email. Retrieved August 17, 2023.
+Procedure (G0010 Turla): [Turla](https://attack.mitre.org/groups/G0010) has obtained and customized publicly-available tools like [Mimikatz](https://attack.mitre.org/software/S0002).(Citation: Symantec Waterbug Jun 2019)
+  proc ref: Symantec Waterbug Jun 2019 | https://www.symantec.com/blogs/threat-intelligence/waterbug-espionage-governments | Symantec DeepSight Adversary Intelligence Team. (2019, June 20). Waterbug: Espionage Group Rolls Out Brand-New Toolset in Attacks Against Governments. Retrieved July 8, 2019.
+Mitigation: M1056 Pre-compromise
+  Mitigation desc: Pre-compromise mitigations involve proactive measures and defenses implemented to prevent adversaries from successfully identifying and exploiting weaknesses during the Reconnaissance and Resource Development phases of an attack. These activities focus on reducing an organization's attack surface, identify adversarial preparation efforts, and increase the difficulty for attackers to conduct successful operations. This mitigation can be implemented through the following measures:
+
+Limit Informati
+  Mitigation rel desc: This technique cannot be easily mitigated with preventive controls since it is based on behaviors performed outside of the scope of enterprise defenses and controls.

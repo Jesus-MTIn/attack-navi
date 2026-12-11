@@ -1,0 +1,145 @@
+{
+  "versions": {
+    "attack": "20.1",
+    "navigator": "5.3.2",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Capa defensiva (taller sector Gobierno, AMSC Ecuador). Técnicas seleccionadas de las más recurrentes (score 3) entre APT28/APT29/Turla en Enterprise ATT&CK v20.1. Color verde = técnica cubierta/priorizada en la propuesta defensiva conceptual. Comentarios incluyen mitigaciones verificadas en STIX (relationship mitigates).",
+  "filters": {
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS",
+      "Network Devices",
+      "ESXi",
+      "PRE",
+      "Containers",
+      "IaaS",
+      "SaaS",
+      "Office Suite",
+      "Identity Provider"
+    ]
+  },
+  "sorting": 0,
+  "layout": {
+    "layout": "side",
+    "aggregateFunction": "average",
+    "showID": false,
+    "showName": true,
+    "showAggregateScores": false,
+    "countUnscored": false,
+    "expandedSubtechniques": "none"
+  },
+  "hideDisabled": false,
+  "techniques": [
+    {
+      "techniqueID": "T1005",
+      "tactic": "collection",
+      "score": 1,
+      "color": "#74c476",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false,
+      "comment": "Táctica: Collection. Riesgo: exfiltración de datos locales sensibles. Mitigación verificada (STIX v20.1): M1057 Data Loss Prevention - usar DLP para detectar/restringir acceso y movimiento de datos sensibles no cifrados."
+    },
+    {
+      "techniqueID": "T1036.005",
+      "tactic": "stealth",
+      "score": 1,
+      "color": "#74c476",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false,
+      "comment": "Táctica: Stealth (phase_name STIX v20.1). Riesgo: evasión mediante nombres/ubicaciones legítimas. Mitigaciones verificadas: M1022 Restrict File and Directory Permissions (proteger directorios sensibles como System32); M1038 Execution Prevention (control de ejecución por atributos distintos al nombre); M1045 Code Signing (requerir binarios/imagenes firmadas)."
+    },
+    {
+      "techniqueID": "T1059.001",
+      "tactic": "execution",
+      "score": 1,
+      "color": "#74c476",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false,
+      "comment": "Táctica: Execution. Riesgo: ejecución de comandos/scripts PowerShell. Mitigaciones verificadas: M1042 Disable or Remove Feature or Program (restringir/deshabilitar PowerShell/WinRM cuando no se necesite); M1049 Antivirus/Antimalware; M1045 Code Signing (ejecutar solo scripts firmados); M1026 Privileged Account Management (restringir ejecución a admins, considerar JEA/Constrained Language Mode); M1038 Execution Prevention (AppLocker/WDAC/CLM)."
+    },
+    {
+      "techniqueID": "T1068",
+      "tactic": "privilege-escalation",
+      "score": 1,
+      "color": "#74c476",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false,
+      "comment": "Táctica: Privilege Escalation. Riesgo: escalada por explotación de vulnerabilidades. Mitigaciones verificadas: M1051 Update Software (parcheo); M1050 Exploit Protection (EDR/ASR/EMET/CFI); M1048 Application Isolation and Sandboxing; M1019 Threat Intelligence Program; M1038 Execution Prevention (bloqueo de drivers vulnerables conocidos)."
+    },
+    {
+      "techniqueID": "T1105",
+      "tactic": "command-and-control",
+      "score": 1,
+      "color": "#74c476",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false,
+      "comment": "Táctica: Command and Control. Riesgo: ingreso de herramientas/payloads externos. Mitigaciones verificadas: M1031 Network Intrusion Prevention (firmas/IDS/IPS); M1037 Filter Network Traffic (filtrado de egress y destinos no aprobados)."
+    },
+    {
+      "techniqueID": "T1204.001",
+      "tactic": "execution",
+      "score": 1,
+      "color": "#74c476",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false,
+      "comment": "Táctica: Execution. Riesgo: ejecución por clic en enlace malicioso (spearphishing link). Mitigaciones verificadas: M1031 Network Intrusion Prevention; M1017 User Training (concientización phishing); M1021 Restrict Web-Based Content (bloqueo de descargas/contenido no confiable)."
+    },
+    {
+      "techniqueID": "T1547.001",
+      "tactic": "persistence",
+      "score": 1,
+      "color": "#74c476",
+      "enabled": true,
+      "metadata": [],
+      "links": [],
+      "showSubtechniques": false,
+      "comment": "Táctica: Persistence / Privilege Escalation. Riesgo: persistencia mediante Run Keys/Startup Folder. Mitigaciones verificadas en STIX v20.1: no se encontraron relaciones \"mitigates\" directas para esta técnica en el bundle consultado (verificación realizada por consulta del bundle). Controles defensivos deben alinearse a monitoreo de cambios de registro/startup y principio de mínimo privilegio (sin inventar mapeo STIX)."
+    }
+  ],
+  "gradient": {
+    "colors": [
+      "#ffffff",
+      "#66b1ff"
+    ],
+    "minValue": 0,
+    "maxValue": 1
+  },
+  "legendItems": [
+    {
+      "label": "Control defensivo propuesto (cobertura conceptual)",
+      "color": "#74c476"
+    }
+  ],
+  "metadata": [
+    {
+      "name": "scope",
+      "value": "AMSC Ecuador (organización ficticia) - taller defensivo"
+    },
+    {
+      "name": "source",
+      "value": "MITRE ATT&CK Enterprise v20.1 (attack-stix-data)"
+    },
+    {
+      "name": "criteria",
+      "value": "Técnicas score=3 (APT28/APT29/Turla) + mitigaciones STIX verificadas"
+    }
+  ],
+  "links": [],
+  "showTacticRowBackground": false,
+  "tacticRowBackground": "#dddddd"
+}
